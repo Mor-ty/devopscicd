@@ -7,6 +7,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class MyController {
 	@GetMapping("/")
 	public String Home() {
-		return "Welcome to jenkin demo controller";
+		return "Welcome to jenkin demo controller by Sachin Patil";
 	}
 }
